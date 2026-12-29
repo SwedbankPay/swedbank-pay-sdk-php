@@ -27,7 +27,7 @@ jobs:
 
       - name: Execute GitVersion
         id: gitversion # step id used as reference for output values
-        uses: gittools/actions/gitversion/execute@da21e58e55c27ade894dab7c390a5cc3213a7552 # Version 3.1.1
+        uses: gittools/actions/gitversion/execute@c9789b6fa83d4aa353c59baeb0b6199644cd7f5e # Version 3.1.1
 
       - name: Version label for unstable builds
         id: unstable
